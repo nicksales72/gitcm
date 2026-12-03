@@ -61,3 +61,7 @@ gitcm --model openai/gpt-5.6-sol # override the configured model once
 ```
 
 Only staged changes from `git diff --cached` are included in the OpenCode prompt. OpenCode then sends that prompt using its connected OpenAI account. The diff is limited to 100 KiB to avoid low-quality requests.
+
+## Screenshots
+
+![Example Usage](/assets/example-usage.png)
