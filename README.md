@@ -64,4 +64,4 @@ Only staged changes from `git diff --cached` are included in the OpenCode prompt
 
 ## Screenshots
 
-![Example Usage](/assets/example.png)
+![Example Usage](/assets/example-usage.png)
